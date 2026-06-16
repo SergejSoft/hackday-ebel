@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+frontend/.env
+
+# Existing Caspar repos — not part of this HackDay project
+caspar-backend/
+caspar-frontend/
+caspar-react-native/
+infrastructure/
+infrastructure-live/
+_Stakeholder_Context/
