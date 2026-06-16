@@ -2,8 +2,11 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// Vercel serves from the root domain; GitHub Pages serves under /hackday-ebel/.
+const base = process.env.VERCEL ? '/' : '/hackday-ebel/';
+
 export default defineConfig({
-  base: '/hackday-ebel/',
+  base,
   plugins: [
     react(),
     VitePWA({
@@ -18,8 +21,8 @@ export default defineConfig({
         background_color: '#EFEFFF',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/hackday-ebel/',
-        scope: '/hackday-ebel/',
+        start_url: base,
+        scope: base,
         lang: 'de',
         icons: [
           {
